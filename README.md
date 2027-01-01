@@ -105,7 +105,7 @@ Created four visualisations using Matplotlib:
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/Cereal-Nutrition-Analysis.git
+git clone https://github.com/Huma307/Cereal-Nutrition-Analysis.git
 ```
 
 2. Navigate to the project folder:
@@ -150,11 +150,6 @@ Through this project, I gained practical experience in:
 - Visualising data using different chart types.
 - Exporting processed datasets into CSV files.
 
-## 👩‍💻 Author
-
-**[Your Name]**
-
-GitHub: [Your GitHub Profile](https://github.com/your-username)
 
 ---
 
