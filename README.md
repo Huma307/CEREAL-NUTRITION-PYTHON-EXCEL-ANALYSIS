@@ -32,7 +32,7 @@ Cereal-Nutrition-Analysis/
 │
 ├── cereal_project.ipynb
 ├── Cereal_Nutrition_Small.csv
-├── new cereal analysis.csv
+├── cleaned_cereal_analysis.csv
 └── README.md
 ```
 
@@ -134,7 +134,7 @@ jupyter notebook
 
 The analysed dataset is exported into a new CSV file:
 
-`new cereal analysis.csv`
+`cleaned_cereal_analysis.csv`
 
 This file contains the original dataset along with the newly created `sugar_ratio` column.
 
